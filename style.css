@@ -1,0 +1,126 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color:white;
+}
+
+.top-section {
+    width: 1540px;
+    min-height: 613px;
+    box-sizing: border-box;
+    margin-top: 94.46px;
+    margin-left: 89px;
+    padding: 30px;
+    color: #000000;
+    background-color: #ffffff;
+}
+
+.top-section h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 64px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 1;
+    text-decoration: underline;
+    margin-top: 0;
+}
+
+.top-section p {
+    font-family: 'Inter', sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.top-section p b i {
+    font-size: 40px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.top-section a {
+    font-family: 'Inter', sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1;
+    color: #000000;
+    text-decoration: underline;
+}
+
+
+.image-section {
+    width: 360px;
+    padding: 0;
+    margin-left: 89px;
+    background-color: #ffffff;
+}
+
+/* .image-section h2 {
+    margin-top: 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: underline;
+    margin: 0;
+    padding: 2px;
+    color: #000000;
+} */
+
+/* .image-section img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+} */
+
+.more-images {
+    font-family: 'Inter', sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1;
+    color: #000000;
+    text-decoration: underline;
+    margin-left:89px;
+}
+
+
+
+.trivia-section {
+    width: 1623px;
+    height: 469px;
+    position: absolute;
+    top: 1795px;
+    left: 58px;
+    color: #000000;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.trivia-section h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 64px;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-decoration: underline;
+}
+
+.trivia-section ul {
+    font-family: 'Inter', sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 100%;
+    letter-spacing: 0;
+    color: #000000;
+    padding-left: 50px;
+}
+
+.trivia-section li {
+    margin-bottom: 12px;
+}
